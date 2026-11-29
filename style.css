@@ -25,50 +25,80 @@ body {
 
 #hud {
   position: fixed;
-  top: 20px;
-  left: 20px;
+  top: 16px;
+  left: 16px;
+  max-width: 340px;
   z-index: 10;
-  background: rgba(10, 18, 36, 0.78);
+  background: rgba(10, 18, 36, 0.82);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 12px;
-  padding: 16px 20px;
+  padding: 14px 16px;
 }
 
 #hud h1 {
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   margin-bottom: 4px;
 }
 
 #hud p {
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   color: #a9b8d0;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
+}
+
+.planet-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.planet-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #dbe6f7;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+  padding: 5px 9px;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.planet-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.planet-btn.active {
+  background: #1d6ef2;
+  border-color: #4c8ff8;
+  color: #fff;
+  font-weight: 600;
 }
 
 .controls {
   display: flex;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
-button {
+.controls button {
   background: #1d6ef2;
   color: #fff;
   border: none;
   border-radius: 8px;
-  padding: 8px 14px;
-  font-size: 0.85rem;
+  padding: 7px 12px;
+  font-size: 0.82rem;
   cursor: pointer;
 }
 
-button:hover {
+.controls button:hover {
   background: #1558c7;
 }
 
 #reset-view {
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.14);
 }
 
 #reset-view:hover {
-  background: rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.24);
 }
