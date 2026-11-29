@@ -37,7 +37,7 @@ resize();
 const earthImg = new Image();
 earthImg.crossOrigin = 'anonymous';
 earthImg.src =
-  'https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Blue_Marble_2002.png/1280px-Blue_Marble_2002.png';
+  '/earth.png';
 
 earthImg.onload = () => {
   const off = document.createElement('canvas');
