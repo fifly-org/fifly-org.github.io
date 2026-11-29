@@ -3,54 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terra Chronicle — Earth Science & Exploration Blog</title>
+  <title>3D Earth Explorer</title>
   <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <span class="globe-badge">🌍</span>
-        <div>
-          <h1>Terra Chronicle</h1>
-          <p class="tagline">Field notes on geology, oceans, climate &amp; our living planet</p>
-        </div>
-      </div>
-      <nav class="filters" aria-label="Article categories">
-        <button class="filter-btn active" data-category="all">All Posts</button>
-        <button class="filter-btn" data-category="Geology">Geology</button>
-        <button class="filter-btn" data-category="Oceans">Oceans</button>
-        <button class="filter-btn" data-category="Atmosphere">Atmosphere</button>
-      </nav>
-    </div>
-  </header>
-
-  <main class="container">
-    <!-- Featured Hero Article -->
-    <section id="featured-post" class="featured-card"></section>
-
-    <!-- Article Grid -->
-    <section aria-label="Latest articles">
-      <h2 class="section-heading">Latest Articles</h2>
-      <div id="posts-grid" class="posts-grid"></div>
-    </section>
-  </main>
-
-  <!-- Full Article Reader Modal -->
-  <div id="reader-modal" class="modal hidden" role="dialog" aria-modal="true">
-    <div class="modal-backdrop" id="close-backdrop"></div>
-    <article class="modal-content">
-      <button id="close-modal" class="close-btn" aria-label="Close article">&times;</button>
-      <div id="modal-body"></div>
-    </article>
+  <div id="hud">
+    <h1>Planet Earth 3D</h1>
+    <p>Drag to orbit &bull; Scroll to zoom</p>
+    <button id="toggle-spin">Pause Rotation</button>
   </div>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>Hosted on GitHub Pages &bull; Exploring Planet Earth</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+  <canvas id="earth-canvas"></canvas>
+  <script type="module" src="script.js"></script>
 </body>
 </html>
