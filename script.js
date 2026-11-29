@@ -1,3 +1,7 @@
+window.addEventListener('error', (e) => {
+  const el = document.getElementById('status');
+  if (el) el.textContent = 'Error: ' + e.message;
+});
 // Mouse wheel zoom
 window.addEventListener(
   'wheel',
