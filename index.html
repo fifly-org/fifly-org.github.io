@@ -3,24 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3D Earth Explorer</title>
+  <title>Planet Earth Explorer</title>
   <link rel="stylesheet" href="style.css" />
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
-        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
-      }
-    }
-  </script>
 </head>
 <body>
   <div id="hud">
-    <h1>Planet Earth 3D</h1>
-    <p>Drag to orbit &bull; Scroll to zoom</p>
-    <button id="toggle-spin">Pause Rotation</button>
+    <h1>Planet Earth</h1>
+    <p id="status">Loading high-clarity Earth map...</p>
+    <div class="controls">
+      <button id="toggle-spin">Pause Rotation</button>
+      <button id="reset-view">Reset View</button>
+    </div>
   </div>
   <canvas id="earth-canvas"></canvas>
-  <script type="module" src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
