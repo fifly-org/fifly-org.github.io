@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Planet Earth Explorer</title>
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -12,7 +12,9 @@
     <p id="status">Loading high-clarity Earth map...</p>
     <div class="controls">
       <button id="toggle-spin">Pause Rotation</button>
-      <button id="reset-view">Reset View</button>
+      <button id="zoom-in" title="Zoom In">+</button>
+      <button id="zoom-out" title="Zoom Out">&minus;</button>
+      <button id="reset-view">Reset</button>
     </div>
   </div>
   <canvas id="earth-canvas"></canvas>
