@@ -9,12 +9,18 @@ body {
   color: #f0f4f8;
   font-family: system-ui, -apple-system, sans-serif;
   overflow: hidden;
+  touch-action: none;
 }
 
 #earth-canvas {
   display: block;
   width: 100vw;
   height: 100vh;
+  cursor: grab;
+}
+
+#earth-canvas:active {
+  cursor: grabbing;
 }
 
 #hud {
@@ -22,9 +28,9 @@ body {
   top: 20px;
   left: 20px;
   z-index: 10;
-  background: rgba(10, 18, 36, 0.72);
+  background: rgba(10, 18, 36, 0.78);
   backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 12px;
   padding: 16px 20px;
 }
@@ -40,7 +46,12 @@ body {
   margin-bottom: 12px;
 }
 
-#toggle-spin {
+.controls {
+  display: flex;
+  gap: 8px;
+}
+
+button {
   background: #1d6ef2;
   color: #fff;
   border: none;
@@ -50,6 +61,14 @@ body {
   cursor: pointer;
 }
 
-#toggle-spin:hover {
+button:hover {
   background: #1558c7;
+}
+
+#reset-view {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+#reset-view:hover {
+  background: rgba(255, 255, 255, 0.22);
 }
